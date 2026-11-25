@@ -7,7 +7,6 @@
     "estadoKey": "proyecto_estado_completado",
     "estadoFallback": "Completado",
     "estadoTipo": "completado",
-    "categoria": "Videojuegos",
     "githubUrl": "https://github.com/JordiESMA/atlas-de-aethria",
     "tecnologias": [
       {
@@ -19,9 +18,17 @@
         "badge": "https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"
       },
       {
+        "nombre": "JavaScript",
+        "badge": "https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"
+      },
+      {
         "nombre": "Node.js",
         "badge": "https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"
       }
+    ],
+    "lenguajes": [
+      "C#",
+      "JavaScript"
     ]
   },
   {
@@ -32,7 +39,6 @@
     "estadoKey": "proyecto_estado_construccion",
     "estadoFallback": "En construcción",
     "estadoTipo": "construccion",
-    "categoria": "Full Stack",
     "githubUrl": "https://github.com/JordiESMA/tallerMecanico",
     "tecnologias": [
       {
@@ -51,18 +57,20 @@
         "nombre": "Velneo",
         "badge": "https://img.shields.io/badge/Velneo-6750A4?style=for-the-badge&logo=&logoColor=white"
       }
+    ],
+    "lenguajes": [
+      "PHP"
     ]
   },
   {
     "id": "shareticket",
     "nombre": "ShareTicket",
     "descripcionKey": "proyecto_shareticket_desc",
-    "descripcionFallback": "Aplicación Android para compartir y gestionar entradas, desarrollada con Kotlin y Jetpack Compose. Incluye autenticación de usuarios con Firebase y gestión de tickets.",
+    "descripcionFallback": "Aplicación Android para crear y compartir listas de la compra. Permite organizar artículos por categoría, marcarlos como completados y gestionar amistades, con acceso mediante Google y datos almacenados en Cloud Firestore. Proyecto realizado en equipo con Kotlin y Jetpack Compose.",
     "estadoKey": "proyecto_estado_completado",
     "estadoFallback": "Completado",
     "estadoTipo": "completado",
-    "categoria": "Android",
-    "githubUrl": "https://github.com/JordiESMA/ShareTicket.git",
+    "githubUrl": "https://github.com/JordiESMA/ShareTicket",
     "tecnologias": [
       {
         "nombre": "Kotlin",
@@ -75,7 +83,14 @@
       {
         "nombre": "Firebase",
         "badge": "https://img.shields.io/badge/Firebase-%23DD2C00.svg?style=for-the-badge&logo=firebase&logoColor=white"
+      },
+      {
+        "nombre": "Cloud Firestore",
+        "badge": "https://img.shields.io/badge/Cloud_Firestore-DD2C00?style=for-the-badge&logo=firebase&logoColor=white"
       }
+    ],
+    "lenguajes": [
+      "Kotlin"
     ]
   },
   {
@@ -86,7 +101,6 @@
     "estadoKey": "proyecto_estado_completado",
     "estadoFallback": "Completado",
     "estadoTipo": "completado",
-    "categoria": "Full Stack",
     "githubUrl": "https://github.com/JordiESMA/footballLeaugue",
     "tecnologias": [
       {
@@ -105,18 +119,20 @@
         "nombre": "H2",
         "badge": "https://img.shields.io/badge/H2-005C84?style=for-the-badge&logo=databricks&logoColor=white"
       }
+    ],
+    "lenguajes": [
+      "Java"
     ]
   },
   {
     "id": "buscador-fc26",
     "nombre": "Buscador EA FC 26",
     "descripcionKey": "proyecto2_texto",
-    "descripcionFallback": "Buscador de jugadores con filtrado dinámico por liga y club, paginación, vista detallada y favoritos con localStorage.",
-    "estadoKey": "proyecto_estado_completado",
-    "estadoFallback": "Completado",
-    "estadoTipo": "completado",
-    "categoria": "Frontend",
-    "githubUrl": "https://github.com/JordiESMA/fifaPlayers.git",
+    "descripcionFallback": "Buscador de jugadores de EA FC 26 con JavaScript, HTML y CSS. Consulta un conjunto de datos JSON e incluye búsqueda por nombre, filtros por liga, nacionalidad y club, paginación y una ficha con estadísticas del jugador. Proyecto en desarrollo.",
+    "estadoKey": "proyecto_estado_construccion",
+    "estadoFallback": "En construcción",
+    "estadoTipo": "construccion",
+    "githubUrl": "https://github.com/JordiESMA/fifaPlayers",
     "tecnologias": [
       {
         "nombre": "JavaScript",
@@ -130,31 +146,36 @@
         "nombre": "CSS",
         "badge": "https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"
       }
+    ],
+    "lenguajes": [
+      "JavaScript"
     ]
   },
   {
     "id": "portfolio-astro",
     "nombre": "Portfolio Web Personal",
     "descripcionKey": "proyecto_portfolio_desc",
-    "descripcionFallback": "Portfolio moderno desarrollado con Astro, TypeScript, soporte multidioma reactivo (ES, EN, CA) y tema Obsidian.",
+    "descripcionFallback": "Portfolio personal desarrollado con Astro y TypeScript, con páginas de presentación, proyectos y contacto. Incluye cambio de idioma entre castellano, inglés y catalán y un diseño oscuro con CSS propio.",
     "estadoKey": "proyecto_estado_completado",
     "estadoFallback": "Completado",
     "estadoTipo": "completado",
-    "categoria": "Frontend",
-    "githubUrl": "https://github.com/JordiESMA/astroPortfolioWeb.git",
+    "githubUrl": "https://github.com/JordiESMA/astroPortfolioWeb",
     "tecnologias": [
       {
         "nombre": "Astro",
         "badge": "https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white"
       },
       {
-        "nombre": "JavaScript",
-        "badge": "https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"
+        "nombre": "TypeScript",
+        "badge": "https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"
       },
       {
         "nombre": "CSS",
         "badge": "https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"
       }
+    ],
+    "lenguajes": [
+      "TypeScript"
     ]
   },
   {
@@ -165,7 +186,6 @@
     "estadoKey": "proyecto_estado_construccion",
     "estadoFallback": "En construcción",
     "estadoTipo": "construccion",
-    "categoria": "Android",
     "githubUrl": "https://github.com/JordiESMA/FitnessApp",
     "tecnologias": [
       {
@@ -176,23 +196,28 @@
         "nombre": "Jetpack Compose",
         "badge": "https://img.shields.io/badge/Jetpack%20Compose-%234285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white"
       }
+    ],
+    "lenguajes": [
+      "Kotlin"
     ]
   },
   {
     "id": "rpg-java",
     "nombre": "RPG Java DragonQuest",
     "descripcionKey": "proyecto1_texto",
-    "descripcionFallback": "Juego de rol al estilo DragonQuest con monstruos, cofres y sistema de armas. Aplica interfaces, herencia y POO.",
+    "descripcionFallback": "Juego de rol por turnos inspirado en Dragon Quest, desarrollado en equipo como proyecto de DAM. Incluye combate, gestión de vida y daño y progresión por experiencia; aplica clases, herencia e interfaces en Java.",
     "estadoKey": "proyecto_estado_completado",
     "estadoFallback": "Completado",
     "estadoTipo": "completado",
-    "categoria": "Java",
-    "githubUrl": "https://github.com/JordiESMA/JAVA_DRAGONQUEST.git",
+    "githubUrl": "https://github.com/JordiESMA/JAVA_DRAGONQUEST",
     "tecnologias": [
       {
         "nombre": "Java",
         "badge": "https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white"
       }
+    ],
+    "lenguajes": [
+      "Java"
     ]
   },
   {
@@ -203,7 +228,6 @@
     "estadoKey": "proyecto_estado_completado",
     "estadoFallback": "Completado",
     "estadoTipo": "completado",
-    "categoria": "Android",
     "githubUrl": "https://github.com/JordiESMA/CalculatorIMC",
     "tecnologias": [
       {
@@ -214,6 +238,9 @@
         "nombre": "Jetpack Compose",
         "badge": "https://img.shields.io/badge/Jetpack%20Compose-%234285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white"
       }
+    ],
+    "lenguajes": [
+      "Kotlin"
     ]
   }
 ]

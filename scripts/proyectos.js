@@ -1,6 +1,6 @@
 
 async function fetchJSON(ruta) {
-  const respuesta = await fetch(ruta);
+  const respuesta = await fetch(ruta + '?v=20261125-3', { cache: 'no-cache' });
 
   if (!respuesta.ok) {
     throw new Error("Error cargando " + ruta);
@@ -42,13 +42,13 @@ async function initProyectosPage() {
   }
 
   // Crear las opciones del filtro
-  const categorias = [...new Set(proyectos.map(p => p.categoria))].sort();
+  const lenguajes = [...new Set(proyectos.flatMap(p => p.lenguajes))].sort();
 
   filtroSelect.innerHTML = '<option value="todos">Todos</option>';
 
-  categorias.forEach(categoria => {
+  lenguajes.forEach(lenguaje => {
     filtroSelect.innerHTML += `
-      <option value="${categoria}">${categoria}</option>
+      <option value="${lenguaje}">${lenguaje}</option>
     `;
   });
 
@@ -59,7 +59,7 @@ async function initProyectosPage() {
 
     const lista = filtro === 'todos'
       ? proyectos
-      : proyectos.filter(p => p.categoria === filtro);
+      : proyectos.filter(p => p.lenguajes.includes(filtro));
 
     // Mostrar mensaje si no hay proyectos
     if (mensajeVacio) {
