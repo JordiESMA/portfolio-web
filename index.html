@@ -52,10 +52,12 @@
       <section id="proyectos" class="seccion">
         <h2 data-idioma="proyectos_titulo"></h2>
 
-        <label for="filtroLenguaje" data-idioma="proyectos_filtrar">Filtrar por categoría:</label>
-        <select id="filtroLenguaje">
-          <option value="todos" data-idioma="proyectos_todos">Todos</option>
-        </select>
+        <div class="proyectos-filtro">
+          <label for="filtroLenguaje" data-idioma="proyectos_filtrar">Filtrar por categoría:</label>
+          <select id="filtroLenguaje">
+            <option value="todos" data-idioma="proyectos_todos">Todos</option>
+          </select>
+        </div>
 
         <div class="proyectos-grid" id="proyectos-container"></div>
         <p id="mensaje-vacio" class="oculto" data-idioma="proyectos_vacio">

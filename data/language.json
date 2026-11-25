@@ -1,4 +1,3 @@
-
 {
   "es": {
     "inicio_texto": "Estudiante de DAM (Desarrollo de Aplicaciones Multiplataforma) y desarrollador en formación, actualmente en prácticas desarrollando un ERP con Velneo.",
@@ -24,7 +23,11 @@
     "contacto_titulo": "Contacto",
     "contacto_email": "Mandar correo",
     "contacto_linkedin": "LinkedIn",
-    "contacto_github": "GitHub"
+    "contacto_github": "GitHub",
+    "proyecto_atlas_aethria_desc": "Juego de estrategia por turnos para dos jugadores en Windows, creado con Unity y C#. Incluye conquista de territorios, gestión de recursos, partidas locales y salas online con servidor Node.js.",
+    "proyecto_taller_mecanico_desc": "Aplicación web con zonas de cliente, trabajador y administración para un taller mecánico. Desarrollada con Laravel e integración API con Velneo para sincronizar vehículos, piezas, reparaciones y compraventas. En desarrollo.",
+    "proyecto_fitness_app_desc": "Aplicación Android de fitness desarrollada con Kotlin y Jetpack Compose. Permite consultar y editar el perfil de usuario; las pantallas y funcionalidades se amplían durante su desarrollo.",
+    "proyecto_calculadora_imc_desc": "Aplicación Android en Kotlin y Jetpack Compose para calcular el índice de masa corporal. Incluye controles interactivos de peso y altura, resultado personalizado y temas claro y oscuro."
   },
   "en": {
     "inicio_texto": "DAM (Multiplatform Application Development) student and developer in training, currently interning building an ERP with Velneo.",
@@ -50,7 +53,11 @@
     "contacto_titulo": "Contact",
     "contacto_email": "Send Mail",
     "contacto_linkedin": "LinkedIn",
-    "contacto_github": "GitHub"
+    "contacto_github": "GitHub",
+    "proyecto_atlas_aethria_desc": "Two-player turn-based strategy game for Windows, built with Unity and C#. Features territory conquest, resource management, local matches and online rooms with a Node.js server.",
+    "proyecto_taller_mecanico_desc": "Workshop web application with customer, staff and administration areas. Built with Laravel and a Velneo API integration to synchronize vehicles, parts, repairs and sales. In development.",
+    "proyecto_fitness_app_desc": "Android fitness application built with Kotlin and Jetpack Compose. Supports viewing and editing the user profile, with more screens and features being added during development.",
+    "proyecto_calculadora_imc_desc": "Android application built with Kotlin and Jetpack Compose to calculate body mass index. Includes interactive weight and height controls, a personalized result, and light and dark themes."
   },
   "ca": {
     "inicio_texto": "Estudiant de DAM (Desenvolupament d'Aplicacions Multiplataforma) i desenvolupador en formació, actualment fent pràctiques desenvolupant un ERP amb Velneo.",
@@ -76,6 +83,10 @@
     "contacto_titulo": "Contacte",
     "contacto_email": "Manar correu",
     "contacto_linkedin": "LinkedIn",
-    "contacto_github": "GitHub"
+    "contacto_github": "GitHub",
+    "proyecto_atlas_aethria_desc": "Joc d’estratègia per torns per a dos jugadors a Windows, creat amb Unity i C#. Inclou conquesta de territoris, gestió de recursos, partides locals i sales en línia amb servidor Node.js.",
+    "proyecto_taller_mecanico_desc": "Aplicació web amb zones de client, treballador i administració per a un taller mecànic. Desenvolupada amb Laravel i integració API amb Velneo per sincronitzar vehicles, peces, reparacions i compravendes. En desenvolupament.",
+    "proyecto_fitness_app_desc": "Aplicació Android de fitness desenvolupada amb Kotlin i Jetpack Compose. Permet consultar i editar el perfil d’usuari; les pantalles i funcionalitats s’amplien durant el desenvolupament.",
+    "proyecto_calculadora_imc_desc": "Aplicació Android en Kotlin i Jetpack Compose per calcular l’índex de massa corporal. Inclou controls interactius de pes i alçada, resultat personalitzat i temes clar i fosc."
   }
 }

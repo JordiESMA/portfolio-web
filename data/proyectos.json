@@ -1,48 +1,81 @@
 [
   {
-    "id": "rpg-java",
-    "nombre": "RPG Java DragonQuest",
-    "descripcionKey": "proyecto1_texto",
-    "descripcionFallback": "Juego de rol al estilo DragonQuest con monstruos, cofres y sistema de armas. Aplica interfaces, herencia y POO.",
+    "id": "atlas-aethria",
+    "nombre": "Atlas de Aethria",
+    "descripcionKey": "proyecto_atlas_aethria_desc",
+    "descripcionFallback": "Juego de estrategia por turnos para dos jugadores en Windows, creado con Unity y C#. Incluye conquista de territorios, gestión de recursos, partidas locales y salas online con servidor Node.js.",
     "estadoKey": "proyecto_estado_completado",
     "estadoFallback": "Completado",
     "estadoTipo": "completado",
-    "categoria": "Java",
-    "githubUrl": "https://github.com/JordiESMA/JAVA_DRAGONQUEST.git",
+    "categoria": "Videojuegos",
+    "githubUrl": "https://github.com/JordiESMA/atlas-de-aethria",
     "tecnologias": [
-      { "nombre": "Java", "badge": "https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" }
+      {
+        "nombre": "Unity",
+        "badge": "https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white"
+      },
+      {
+        "nombre": "C#",
+        "badge": "https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"
+      },
+      {
+        "nombre": "Node.js",
+        "badge": "https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"
+      }
     ]
   },
   {
-    "id": "buscador-fc26",
-    "nombre": "Buscador EA FC 26",
-    "descripcionKey": "proyecto2_texto",
-    "descripcionFallback": "Buscador de jugadores con filtrado dinámico por liga y club, paginación, vista detallada y favoritos con localStorage.",
-    "estadoKey": "proyecto_estado_completado",
-    "estadoFallback": "Completado",
-    "estadoTipo": "completado",
-    "categoria": "Frontend",
-    "githubUrl": "https://github.com/JordiESMA/fifaPlayers.git",
+    "id": "taller-mecanico",
+    "nombre": "Taller Mecánico",
+    "descripcionKey": "proyecto_taller_mecanico_desc",
+    "descripcionFallback": "Aplicación web con zonas de cliente, trabajador y administración para un taller mecánico. Desarrollada con Laravel e integración API con Velneo para sincronizar vehículos, piezas, reparaciones y compraventas. En desarrollo.",
+    "estadoKey": "proyecto_estado_construccion",
+    "estadoFallback": "En construcción",
+    "estadoTipo": "construccion",
+    "categoria": "Full Stack",
+    "githubUrl": "https://github.com/JordiESMA/tallerMecanico",
     "tecnologias": [
-      { "nombre": "JavaScript", "badge": "https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" },
-      { "nombre": "HTML", "badge": "https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" },
-      { "nombre": "CSS", "badge": "https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" }
+      {
+        "nombre": "Laravel",
+        "badge": "https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"
+      },
+      {
+        "nombre": "PHP",
+        "badge": "https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"
+      },
+      {
+        "nombre": "SQLite",
+        "badge": "https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"
+      },
+      {
+        "nombre": "Velneo",
+        "badge": "https://img.shields.io/badge/Velneo-6750A4?style=for-the-badge&logo=&logoColor=white"
+      }
     ]
   },
   {
-    "id": "portfolio-astro",
-    "nombre": "Portfolio Web Personal",
-    "descripcionKey": "proyecto_portfolio_desc",
-    "descripcionFallback": "Portfolio moderno desarrollado con Astro, TypeScript, soporte multidioma reactivo (ES, EN, CA) y tema Obsidian.",
+    "id": "shareticket",
+    "nombre": "ShareTicket",
+    "descripcionKey": "proyecto_shareticket_desc",
+    "descripcionFallback": "Aplicación Android para compartir y gestionar entradas, desarrollada con Kotlin y Jetpack Compose. Incluye autenticación de usuarios con Firebase y gestión de tickets.",
     "estadoKey": "proyecto_estado_completado",
     "estadoFallback": "Completado",
     "estadoTipo": "completado",
-    "categoria": "Frontend",
-    "githubUrl": "https://github.com/JordiESMA/astroPortfolioWeb.git",
+    "categoria": "Android",
+    "githubUrl": "https://github.com/JordiESMA/ShareTicket.git",
     "tecnologias": [
-      { "nombre": "Astro", "badge": "https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white" },
-      { "nombre": "JavaScript", "badge": "https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" },
-      { "nombre": "CSS", "badge": "https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" }
+      {
+        "nombre": "Kotlin",
+        "badge": "https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white"
+      },
+      {
+        "nombre": "Jetpack Compose",
+        "badge": "https://img.shields.io/badge/Jetpack%20Compose-%234285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white"
+      },
+      {
+        "nombre": "Firebase",
+        "badge": "https://img.shields.io/badge/Firebase-%23DD2C00.svg?style=for-the-badge&logo=firebase&logoColor=white"
+      }
     ]
   },
   {
@@ -56,33 +89,123 @@
     "categoria": "Backend",
     "githubUrl": "https://github.com/JordiESMA/footballLeaugue.git",
     "tecnologias": [
-      { "nombre": "Spring", "badge": "https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white" },
-      { "nombre": "SQL", "badge": "https://img.shields.io/badge/SQL-005C84?style=for-the-badge&logo=postgresql&logoColor=white" }
+      {
+        "nombre": "Spring",
+        "badge": "https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white"
+      },
+      {
+        "nombre": "SQL",
+        "badge": "https://img.shields.io/badge/SQL-005C84?style=for-the-badge&logo=postgresql&logoColor=white"
+      }
     ]
   },
   {
-  "id": "shareticket",
-  "nombre": "ShareTicket",
-  "descripcionKey": "proyecto_shareticket_desc",
-  "descripcionFallback": "Aplicación Android para compartir y gestionar entradas, desarrollada con Kotlin y Jetpack Compose. Incluye autenticación de usuarios con Firebase y gestión de tickets.",
-  "estadoKey": "proyecto_estado_completado",
-  "estadoFallback": "Completado",
-  "estadoTipo": "completado",
-  "categoria": "Android",
-  "githubUrl": "https://github.com/JordiESMA/ShareTicket.git",
-  "tecnologias": [
-    {
-      "nombre": "Kotlin",
-      "badge": "https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white"
-    },
-    {
-      "nombre": "Jetpack Compose",
-      "badge": "https://img.shields.io/badge/Jetpack%20Compose-%234285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white"
-    },
-    {
-      "nombre": "Firebase",
-      "badge": "https://img.shields.io/badge/Firebase-%23DD2C00.svg?style=for-the-badge&logo=firebase&logoColor=white"
-    }
-  ]
-}
+    "id": "buscador-fc26",
+    "nombre": "Buscador EA FC 26",
+    "descripcionKey": "proyecto2_texto",
+    "descripcionFallback": "Buscador de jugadores con filtrado dinámico por liga y club, paginación, vista detallada y favoritos con localStorage.",
+    "estadoKey": "proyecto_estado_completado",
+    "estadoFallback": "Completado",
+    "estadoTipo": "completado",
+    "categoria": "Frontend",
+    "githubUrl": "https://github.com/JordiESMA/fifaPlayers.git",
+    "tecnologias": [
+      {
+        "nombre": "JavaScript",
+        "badge": "https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"
+      },
+      {
+        "nombre": "HTML",
+        "badge": "https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"
+      },
+      {
+        "nombre": "CSS",
+        "badge": "https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"
+      }
+    ]
+  },
+  {
+    "id": "portfolio-astro",
+    "nombre": "Portfolio Web Personal",
+    "descripcionKey": "proyecto_portfolio_desc",
+    "descripcionFallback": "Portfolio moderno desarrollado con Astro, TypeScript, soporte multidioma reactivo (ES, EN, CA) y tema Obsidian.",
+    "estadoKey": "proyecto_estado_completado",
+    "estadoFallback": "Completado",
+    "estadoTipo": "completado",
+    "categoria": "Frontend",
+    "githubUrl": "https://github.com/JordiESMA/astroPortfolioWeb.git",
+    "tecnologias": [
+      {
+        "nombre": "Astro",
+        "badge": "https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white"
+      },
+      {
+        "nombre": "JavaScript",
+        "badge": "https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"
+      },
+      {
+        "nombre": "CSS",
+        "badge": "https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"
+      }
+    ]
+  },
+  {
+    "id": "fitness-app",
+    "nombre": "Fitness App",
+    "descripcionKey": "proyecto_fitness_app_desc",
+    "descripcionFallback": "Aplicación Android de fitness desarrollada con Kotlin y Jetpack Compose. Permite consultar y editar el perfil de usuario; las pantallas y funcionalidades se amplían durante su desarrollo.",
+    "estadoKey": "proyecto_estado_construccion",
+    "estadoFallback": "En construcción",
+    "estadoTipo": "construccion",
+    "categoria": "Android",
+    "githubUrl": "https://github.com/JordiESMA/FitnessApp",
+    "tecnologias": [
+      {
+        "nombre": "Kotlin",
+        "badge": "https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white"
+      },
+      {
+        "nombre": "Jetpack Compose",
+        "badge": "https://img.shields.io/badge/Jetpack%20Compose-%234285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white"
+      }
+    ]
+  },
+  {
+    "id": "rpg-java",
+    "nombre": "RPG Java DragonQuest",
+    "descripcionKey": "proyecto1_texto",
+    "descripcionFallback": "Juego de rol al estilo DragonQuest con monstruos, cofres y sistema de armas. Aplica interfaces, herencia y POO.",
+    "estadoKey": "proyecto_estado_completado",
+    "estadoFallback": "Completado",
+    "estadoTipo": "completado",
+    "categoria": "Java",
+    "githubUrl": "https://github.com/JordiESMA/JAVA_DRAGONQUEST.git",
+    "tecnologias": [
+      {
+        "nombre": "Java",
+        "badge": "https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white"
+      }
+    ]
+  },
+  {
+    "id": "calculadora-imc",
+    "nombre": "Calculadora IMC",
+    "descripcionKey": "proyecto_calculadora_imc_desc",
+    "descripcionFallback": "Aplicación Android en Kotlin y Jetpack Compose para calcular el índice de masa corporal. Incluye controles interactivos de peso y altura, resultado personalizado y temas claro y oscuro.",
+    "estadoKey": "proyecto_estado_completado",
+    "estadoFallback": "Completado",
+    "estadoTipo": "completado",
+    "categoria": "Android",
+    "githubUrl": "https://github.com/JordiESMA/CalculatorIMC",
+    "tecnologias": [
+      {
+        "nombre": "Kotlin",
+        "badge": "https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white"
+      },
+      {
+        "nombre": "Jetpack Compose",
+        "badge": "https://img.shields.io/badge/Jetpack%20Compose-%234285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white"
+      }
+    ]
+  }
 ]
