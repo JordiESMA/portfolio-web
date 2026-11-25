@@ -80,22 +80,30 @@
   },
   {
     "id": "liga-api",
-    "nombre": "Api gestión de liga",
+    "nombre": "Gestión de Liga de Fútbol",
     "descripcionKey": "proyecto_liga_api",
-    "descripcionFallback": "Api de gestión de ligas de futbol (en este caso la mia).",
-    "estadoKey": "proyecto_estado_construccion",
-    "estadoFallback": "Construcción",
-    "estadoTipo": "construccion",
-    "categoria": "Backend",
-    "githubUrl": "https://github.com/JordiESMA/footballLeaugue.git",
+    "descripcionFallback": "Aplicación web para gestionar equipos, jugadores, jornadas y partidos de fútbol. Incluye resultados, clasificación automática y registro de goles y tarjetas, con Java, Spring Boot, Thymeleaf y persistencia en H2.",
+    "estadoKey": "proyecto_estado_completado",
+    "estadoFallback": "Completado",
+    "estadoTipo": "completado",
+    "categoria": "Full Stack",
+    "githubUrl": "https://github.com/JordiESMA/footballLeaugue",
     "tecnologias": [
       {
-        "nombre": "Spring",
-        "badge": "https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white"
+        "nombre": "Java",
+        "badge": "https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"
       },
       {
-        "nombre": "SQL",
-        "badge": "https://img.shields.io/badge/SQL-005C84?style=for-the-badge&logo=postgresql&logoColor=white"
+        "nombre": "Spring Boot",
+        "badge": "https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"
+      },
+      {
+        "nombre": "Thymeleaf",
+        "badge": "https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white"
+      },
+      {
+        "nombre": "H2",
+        "badge": "https://img.shields.io/badge/H2-005C84?style=for-the-badge&logo=databricks&logoColor=white"
       }
     ]
   },

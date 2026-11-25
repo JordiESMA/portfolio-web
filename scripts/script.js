@@ -1,6 +1,6 @@
 
 async function fetchJSON(ruta) {
-  const respuesta = await fetch(ruta);
+  const respuesta = await fetch(ruta + '?v=20261125-2', { cache: 'no-cache' });
 
   if (!respuesta.ok) {
     throw new Error("Error cargando " + ruta);
@@ -118,7 +118,7 @@ async function initProyectos() {
     // Crear las opciones del filtro
     const categorias = [...new Set(proyectos.map(p => p.categoria))].sort();
 
-    filtroSelect.innerHTML = '<option value="todos">Todos</option>';
+    filtroSelect.innerHTML = '<option value="todos" data-idioma="proyectos_todos">' + traducir('proyectos_todos', 'Todos') + '</option>';
 
     categorias.forEach(categoria => {
       filtroSelect.innerHTML += `
