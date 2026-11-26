@@ -1,6 +1,6 @@
 
 async function fetchJSON(ruta) {
-  const respuesta = await fetch(ruta + '?v=20261125-3', { cache: 'no-cache' });
+  const respuesta = await fetch(ruta + '?v=20261126-1', { cache: 'no-cache' });
 
   if (!respuesta.ok) {
     throw new Error("Error cargando " + ruta);

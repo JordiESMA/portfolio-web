@@ -128,10 +128,10 @@
     "id": "buscador-fc26",
     "nombre": "Buscador EA FC 26",
     "descripcionKey": "proyecto2_texto",
-    "descripcionFallback": "Buscador de jugadores de EA FC 26 con JavaScript, HTML y CSS. Consulta un conjunto de datos JSON e incluye búsqueda por nombre, filtros por liga, nacionalidad y club, paginación y una ficha con estadísticas del jugador. Proyecto en desarrollo.",
-    "estadoKey": "proyecto_estado_construccion",
-    "estadoFallback": "En construcción",
-    "estadoTipo": "construccion",
+    "descripcionFallback": "Buscador de jugadores de EA FC 26 con JavaScript, HTML y CSS. Consulta un conjunto de datos JSON e incluye búsqueda por nombre, filtros por liga, nacionalidad y club, paginación y una ficha con estadísticas del jugador.",
+    "estadoKey": "proyecto_estado_completado",
+    "estadoFallback": "Completado",
+    "estadoTipo": "completado",
     "githubUrl": "https://github.com/JordiESMA/fifaPlayers",
     "tecnologias": [
       {
